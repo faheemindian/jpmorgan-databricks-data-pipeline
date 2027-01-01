@@ -1,0 +1,4 @@
+pos_transaction_id,customer_id,merchant,amount,transaction_date
+2001,101,Amazon,2500,2026-12-30
+2002,102,Target,1500,2026-12-30
+2003,103,Walmart,3500,2026-12-31

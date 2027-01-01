@@ -1,0 +1,4 @@
+customer_id,customer_name,account_type,balance,updated_at
+101,Customer_A,Savings,50000,2026-12-30
+102,Customer_B,Current,75000,2026-12-30
+103,Customer_C,Savings,60000,2026-12-31

@@ -1,0 +1,4 @@
+account_id,customer_id,account_status,last_modified
+501,101,Active,2026-12-30
+502,102,Active,2026-12-30
+503,103,Inactive,2026-12-31

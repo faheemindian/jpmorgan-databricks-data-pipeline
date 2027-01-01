@@ -1,0 +1,4 @@
+customer_id,email,phone,SystemModstamp
+101,customer_a@example.invalid,0000000000,2026-12-30
+102,customer_b@example.invalid,0000000000,2026-12-30
+103,customer_c@example.invalid,0000000000,2026-12-31
