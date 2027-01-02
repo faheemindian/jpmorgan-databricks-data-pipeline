@@ -48,3 +48,71 @@ Python | PySpark | Databricks | Delta Lake | SQL | Unity Catalog | GitHub
 ## Repository
 
 https://github.com/faheemindian/jpmorgan-databricks-data-pipeline
+
+
+
+
+## Project Architecture
+
+This project implements an end-to-end customer data engineering pipeline using **Databricks, PySpark, Delta Lake, and GitHub Actions**.
+
+### Architecture Flow
+
+```text
++--------------------------------------------------+
+|                 SOURCE SYSTEMS                   |
+|                                                  |
+| MySQL | Teradata | SAP HANA | Salesforce | POS   |
++--------------------------------------------------+
+                       |
+                       v
++--------------------------------------------------+
+|                  BRONZE LAYER                    |
+|           Raw Data Ingestion (Delta Lake)        |
+|       Source Tracking & Ingestion Timestamp      |
++--------------------------------------------------+
+                       |
+                       v
++--------------------------------------------------+
+|                  SILVER LAYER                    |
+|       Data Cleaning | Deduplication              |
+|       Schema Validation | Incremental MERGE      |
++--------------------------------------------------+
+                       |
+                       v
++--------------------------------------------------+
+|                   GOLD LAYER                     |
+|              Customer 360 Dataset                |
+|          Banking & POS Aggregations              |
++--------------------------------------------------+
+                       |
+                       v
++--------------------------------------------------+
+|                  SCD TYPE 2                      |
+|         Historical Data Tracking                 |
+|         Effective Dates | Current Flag           |
++--------------------------------------------------+
+                       |
+                       v
++--------------------------------------------------+
+|              DATA QUALITY & TESTING              |
+|       Duplicate | Null | Negative Checks         |
+|              Pytest Unit Tests                   |
++--------------------------------------------------+
+                       |
+                       v
++--------------------------------------------------+
+|               GITHUB ACTIONS CI                  |
+|             Automated Test Execution             |
++--------------------------------------------------+
+```
+
+### Technology Stack
+
+- **Processing:** Databricks, PySpark
+- **Storage:** Delta Lake, Unity Catalog Volumes
+- **Architecture:** Medallion Architecture
+- **Transformation:** Incremental MERGE, SCD Type 2
+- **Testing:** Pytest
+- **CI/CD:** GitHub Actions
+- **Version Control:** Git and GitHub
