@@ -116,3 +116,21 @@ This project implements an end-to-end customer data engineering pipeline using *
 - **Testing:** Pytest
 - **CI/CD:** GitHub Actions
 - **Version Control:** Git and GitHub
+
+
+# Pipeline Execution Screenshots
+
+This folder contains screenshots documenting the JPMorgan Customer 360 Databricks pipeline.
+
+## Screenshots
+
+| Screenshot | Description |
+|---|---|
+| pipeline_execution.png | Databricks workflow execution showing all six pipeline tasks |
+| bronze_layer.png | Bronze ingestion results |
+| silver_layer.png | Silver transformation results |
+| gold_layer.png | Gold Customer 360 output |
+| scd2_output.png | SCD Type 2 historical records |
+| data_quality_report.png | Data quality validation results |
+
+**Note:** Screenshots will be added as execution evidence becomes available.
